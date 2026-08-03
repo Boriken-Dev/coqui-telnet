@@ -1,0 +1,17 @@
+[package]
+name = "coqui-telnet"
+description = "Telnet (RFC 854) wire format and option negotiation: IAC framing, subnegotiation, and the RFC 1143 option state machine. No I/O and no dependencies"
+version = "0.1.0"
+edition = "2024"
+publish = false
+# No `license` field: this crate does not currently ship a LICENSE file, and
+# declaring a licence it does not carry is a claim it cannot support. Restore
+# the field together with the file, never before it.
+readme = "README.md"
+exclude = [".*", "*.local.*"]
+
+[lib]
+name = "coqui_telnet"
+path = "src/lib.rs"
+
+[dependencies]
