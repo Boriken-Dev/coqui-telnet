@@ -4,9 +4,8 @@ description = "Telnet (RFC 854) wire format and option negotiation: IAC framing,
 version = "0.1.0"
 edition = "2024"
 publish = false
-# No `license` field: this crate does not currently ship a LICENSE file, and
-# declaring a licence it does not carry is a claim it cannot support. Restore
-# the field together with the file, never before it.
+license = "MPL-2.0"
+repository = "https://github.com/Boriken-Dev/coqui-telnet"
 readme = "README.md"
 exclude = [".*", "*.local.*"]
 
